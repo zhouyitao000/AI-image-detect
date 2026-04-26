@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>天穹遗迹 FPS</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <canvas id="gameCanvas" width="960" height="540" aria-label="写实幻想风第一人称射击游戏画面"></canvas>
+      <div class="scene-glow" aria-hidden="true"></div>
+      <div class="ornament ornament-left" aria-hidden="true"></div>
+      <div class="ornament ornament-right" aria-hidden="true"></div>
+
+      <section class="hud" aria-live="polite">
+        <div class="hud-block health-block">
+          <span class="hud-label">HP</span>
+          <div class="meter"><i id="healthFill"></i></div>
+          <strong id="healthText">100</strong>
+        </div>
+        <div class="hud-block center-block">
+          <span id="waveText">WAVE 1</span>
+          <strong id="scoreText">0</strong>
+        </div>
+        <div class="hud-block ammo-block">
+          <span class="hud-label">AMMO</span>
+          <strong id="ammoText">12 / 36</strong>
+        </div>
+      </section>
+
+      <div class="crosshair" aria-hidden="true">
+        <i></i><i></i><i></i><i></i>
+      </div>
+      <div id="hitMarker" class="hit-marker" aria-hidden="true">×</div>
+      <div id="damageVignette" class="damage-vignette" aria-hidden="true"></div>
+
+      <section id="panel" class="panel">
+        <div class="brand-row">
+          <span class="brand-mark"></span>
+          <p>SKYREALM RELIC</p>
+        </div>
+        <h1 id="panelTitle">天穹遗迹</h1>
+        <p id="panelCopy">穿过晨光庭院，清空每一轮暗影卫士。</p>
+        <div class="panel-actions">
+          <button id="startButton" type="button">开始</button>
+          <button id="soundButton" type="button" aria-pressed="false">声音</button>
+        </div>
+      </section>
+
+      <div class="touch-layer" aria-hidden="true">
+        <div id="stickBase" class="stick-base"><span id="stickKnob"></span></div>
+        <div class="touch-actions">
+          <button id="touchFire" type="button">●</button>
+          <button id="touchReload" type="button">R</button>
+        </div>
+      </div>
+    </main>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
